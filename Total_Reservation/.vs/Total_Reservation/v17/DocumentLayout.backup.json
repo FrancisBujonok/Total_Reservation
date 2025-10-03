@@ -1,0 +1,104 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Laboratorio_02\\source\\repos\\Total_Reservation\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D2EA1628-592D-4BEF-897A-7405BD40C8DC}|Total_Reservation\\Total_Reservation.csproj|c:\\users\\laboratorio_02\\source\\repos\\total_reservation\\total_reservation\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D2EA1628-592D-4BEF-897A-7405BD40C8DC}|Total_Reservation\\Total_Reservation.csproj|solutionrelative:total_reservation\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2EA1628-592D-4BEF-897A-7405BD40C8DC}|Total_Reservation\\Total_Reservation.csproj|c:\\users\\laboratorio_02\\source\\repos\\total_reservation\\total_reservation\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D2EA1628-592D-4BEF-897A-7405BD40C8DC}|Total_Reservation\\Total_Reservation.csproj|solutionrelative:total_reservation\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2EA1628-592D-4BEF-897A-7405BD40C8DC}|Total_Reservation\\Total_Reservation.csproj|c:\\users\\laboratorio_02\\source\\repos\\total_reservation\\total_reservation\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D2EA1628-592D-4BEF-897A-7405BD40C8DC}|Total_Reservation\\Total_Reservation.csproj|solutionrelative:total_reservation\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2EA1628-592D-4BEF-897A-7405BD40C8DC}|Total_Reservation\\Total_Reservation.csproj|c:\\users\\laboratorio_02\\source\\repos\\total_reservation\\total_reservation\\reserva.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D2EA1628-592D-4BEF-897A-7405BD40C8DC}|Total_Reservation\\Total_Reservation.csproj|solutionrelative:total_reservation\\reserva.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2EA1628-592D-4BEF-897A-7405BD40C8DC}|Total_Reservation\\Total_Reservation.csproj|c:\\users\\laboratorio_02\\source\\repos\\total_reservation\\total_reservation\\sala.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D2EA1628-592D-4BEF-897A-7405BD40C8DC}|Total_Reservation\\Total_Reservation.csproj|solutionrelative:total_reservation\\sala.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\Laboratorio_02\\source\\repos\\Total_Reservation\\Total_Reservation\\Form1.cs",
+              "RelativeDocumentMoniker": "Total_Reservation\\Form1.cs",
+              "ToolTip": "C:\\Users\\Laboratorio_02\\source\\repos\\Total_Reservation\\Total_Reservation\\Form1.cs",
+              "RelativeToolTip": "Total_Reservation\\Form1.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAgwCgAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T22:46:12.42Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form1.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Laboratorio_02\\source\\repos\\Total_Reservation\\Total_Reservation\\Form1.Designer.cs",
+              "RelativeDocumentMoniker": "Total_Reservation\\Form1.Designer.cs",
+              "ToolTip": "C:\\Users\\Laboratorio_02\\source\\repos\\Total_Reservation\\Total_Reservation\\Form1.Designer.cs",
+              "RelativeToolTip": "Total_Reservation\\Form1.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T22:43:29.78Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Reserva.cs",
+              "DocumentMoniker": "C:\\Users\\Laboratorio_02\\source\\repos\\Total_Reservation\\Total_Reservation\\Reserva.cs",
+              "RelativeDocumentMoniker": "Total_Reservation\\Reserva.cs",
+              "ToolTip": "C:\\Users\\Laboratorio_02\\source\\repos\\Total_Reservation\\Total_Reservation\\Reserva.cs",
+              "RelativeToolTip": "Total_Reservation\\Reserva.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAADwvwsAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T22:39:28.171Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Sala.cs",
+              "DocumentMoniker": "C:\\Users\\Laboratorio_02\\source\\repos\\Total_Reservation\\Total_Reservation\\Sala.cs",
+              "RelativeDocumentMoniker": "Total_Reservation\\Sala.cs",
+              "ToolTip": "C:\\Users\\Laboratorio_02\\source\\repos\\Total_Reservation\\Total_Reservation\\Sala.cs",
+              "RelativeToolTip": "Total_Reservation\\Sala.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABUAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T22:38:54.539Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\Laboratorio_02\\source\\repos\\Total_Reservation\\Total_Reservation\\Form1.cs",
+              "RelativeDocumentMoniker": "Total_Reservation\\Form1.cs",
+              "ToolTip": "C:\\Users\\Laboratorio_02\\source\\repos\\Total_Reservation\\Total_Reservation\\Form1.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Total_Reservation\\Form1.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T22:35:13.488Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

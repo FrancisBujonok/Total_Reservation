@@ -1,0 +1,16 @@
+C:\Users\Laboratorio_02\source\repos\Total_Reservation\Total_Reservation\bin\Debug\net8.0-windows\Total_Reservation.exe
+C:\Users\Laboratorio_02\source\repos\Total_Reservation\Total_Reservation\bin\Debug\net8.0-windows\Total_Reservation.deps.json
+C:\Users\Laboratorio_02\source\repos\Total_Reservation\Total_Reservation\bin\Debug\net8.0-windows\Total_Reservation.runtimeconfig.json
+C:\Users\Laboratorio_02\source\repos\Total_Reservation\Total_Reservation\bin\Debug\net8.0-windows\Total_Reservation.dll
+C:\Users\Laboratorio_02\source\repos\Total_Reservation\Total_Reservation\bin\Debug\net8.0-windows\Total_Reservation.pdb
+C:\Users\Laboratorio_02\source\repos\Total_Reservation\Total_Reservation\obj\Debug\net8.0-windows\Total_Reservation.Form1.resources
+C:\Users\Laboratorio_02\source\repos\Total_Reservation\Total_Reservation\obj\Debug\net8.0-windows\Total_Reservation.csproj.GenerateResource.cache
+C:\Users\Laboratorio_02\source\repos\Total_Reservation\Total_Reservation\obj\Debug\net8.0-windows\Total_Reservation.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Laboratorio_02\source\repos\Total_Reservation\Total_Reservation\obj\Debug\net8.0-windows\Total_Reservation.AssemblyInfoInputs.cache
+C:\Users\Laboratorio_02\source\repos\Total_Reservation\Total_Reservation\obj\Debug\net8.0-windows\Total_Reservation.AssemblyInfo.cs
+C:\Users\Laboratorio_02\source\repos\Total_Reservation\Total_Reservation\obj\Debug\net8.0-windows\Total_Reservation.csproj.CoreCompileInputs.cache
+C:\Users\Laboratorio_02\source\repos\Total_Reservation\Total_Reservation\obj\Debug\net8.0-windows\Total_Reservation.dll
+C:\Users\Laboratorio_02\source\repos\Total_Reservation\Total_Reservation\obj\Debug\net8.0-windows\refint\Total_Reservation.dll
+C:\Users\Laboratorio_02\source\repos\Total_Reservation\Total_Reservation\obj\Debug\net8.0-windows\Total_Reservation.pdb
+C:\Users\Laboratorio_02\source\repos\Total_Reservation\Total_Reservation\obj\Debug\net8.0-windows\Total_Reservation.genruntimeconfig.cache
+C:\Users\Laboratorio_02\source\repos\Total_Reservation\Total_Reservation\obj\Debug\net8.0-windows\ref\Total_Reservation.dll
